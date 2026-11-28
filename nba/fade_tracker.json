@@ -5662,8 +5662,8 @@
    "public_side": "over",
    "public_name": "Over",
    "pct": 74,
-   "money": 79,
-   "line": 213.5,
+   "money": 76,
+   "line": 212.5,
    "start": "2026-11-28T23:00Z",
    "matchup": "BKN @ CHA",
    "date": "2026-11-28",
@@ -5692,6 +5692,19 @@
    "line": 219.5,
    "start": "2026-11-29T01:30Z",
    "matchup": "PHI @ HOU",
+   "date": "2026-11-28",
+   "result": null
+  },
+  "401910048-spread": {
+   "id": "401910048",
+   "market": "spread",
+   "public_side": "home",
+   "public_name": "Bulls",
+   "pct": 73,
+   "money": 62,
+   "line": 1.5,
+   "start": "2026-11-29T01:00Z",
+   "matchup": "IND @ CHI",
    "date": "2026-11-28",
    "result": null
   }
