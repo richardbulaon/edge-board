@@ -5707,6 +5707,45 @@
    "matchup": "IND @ CHI",
    "date": "2026-11-28",
    "result": null
+  },
+  "401910051-spread": {
+   "id": "401910051",
+   "market": "spread",
+   "public_side": "away",
+   "public_name": "Lakers",
+   "pct": 71,
+   "money": 82,
+   "line": -3.5,
+   "start": "2026-11-29T21:00Z",
+   "matchup": "LAL @ MEM",
+   "date": "2026-11-29",
+   "result": null
+  },
+  "401910052-total": {
+   "id": "401910052",
+   "market": "total",
+   "public_side": "over",
+   "public_name": "Over",
+   "pct": 76,
+   "money": 84,
+   "line": 213.5,
+   "start": "2026-11-29T21:00Z",
+   "matchup": "BOS @ SA",
+   "date": "2026-11-29",
+   "result": null
+  },
+  "401910057-spread": {
+   "id": "401910057",
+   "market": "spread",
+   "public_side": "away",
+   "public_name": "Nuggets",
+   "pct": 83,
+   "money": 88,
+   "line": -3.5,
+   "start": "2026-11-29T23:00Z",
+   "matchup": "DEN @ TOR",
+   "date": "2026-11-29",
+   "result": null
   }
  }
 }
