@@ -5751,7 +5751,8 @@
    "start": "2026-11-29T23:00Z",
    "matchup": "DEN @ TOR",
    "date": "2026-11-29",
-   "result": null
+   "result": "fade",
+   "final": "105-118"
   },
   "401910053-spread": {
    "id": "401910053",
@@ -5764,7 +5765,8 @@
    "start": "2026-11-29T22:00Z",
    "matchup": "PHX @ UTAH",
    "date": "2026-11-29",
-   "result": null
+   "result": "fade",
+   "final": "105-112"
   },
   "401910055-total": {
    "id": "401910055",
@@ -5777,7 +5779,8 @@
    "start": "2026-11-29T23:00Z",
    "matchup": "ORL @ DET",
    "date": "2026-11-29",
-   "result": null
+   "result": "public",
+   "final": "108-101"
   },
   "401910058-spread": {
    "id": "401910058",
@@ -5790,7 +5793,8 @@
    "start": "2026-11-29T23:00Z",
    "matchup": "NO @ POR",
    "date": "2026-11-29",
-   "result": null
+   "result": "fade",
+   "final": "109-112"
   },
   "401910059-total": {
    "id": "401910059",
@@ -5803,7 +5807,8 @@
    "start": "2026-11-30T01:30Z",
    "matchup": "LAC @ GS",
    "date": "2026-11-29",
-   "result": null
+   "result": "fade",
+   "final": "103-105"
   },
   "401910060-spread": {
    "id": "401910060",
@@ -5816,7 +5821,8 @@
    "start": "2026-11-30T02:00Z",
    "matchup": "MIN @ SAC",
    "date": "2026-11-29",
-   "result": null
+   "result": "public",
+   "final": "116-98"
   },
   "401910054-spread": {
    "id": "401910054",
@@ -5857,7 +5863,8 @@
    "start": "2026-11-29T23:00Z",
    "matchup": "ATL @ NY",
    "date": "2026-11-29",
-   "result": null
+   "result": "public",
+   "final": "132-108"
   },
   "401910057-total": {
    "id": "401910057",
@@ -5870,7 +5877,8 @@
    "start": "2026-11-29T23:00Z",
    "matchup": "DEN @ TOR",
    "date": "2026-11-29",
-   "result": null
+   "result": "fade",
+   "final": "105-118"
   },
   "401910060-total": {
    "id": "401910060",
@@ -5883,6 +5891,111 @@
    "start": "2026-11-30T02:00Z",
    "matchup": "MIN @ SAC",
    "date": "2026-11-29",
+   "result": "fade",
+   "final": "116-98"
+  },
+  "401910061-total": {
+   "id": "401910061",
+   "market": "total",
+   "public_side": "over",
+   "public_name": "Over",
+   "pct": 78,
+   "money": 84,
+   "line": 214.5,
+   "start": "2026-12-01T00:00Z",
+   "matchup": "WSH @ CHA",
+   "date": "2026-11-30",
+   "result": null
+  },
+  "401910062-total": {
+   "id": "401910062",
+   "market": "total",
+   "public_side": "over",
+   "public_name": "Over",
+   "pct": 84,
+   "money": 70,
+   "line": 218.5,
+   "start": "2026-12-01T00:00Z",
+   "matchup": "DEN @ DET",
+   "date": "2026-11-30",
+   "result": null
+  },
+  "401910063-total": {
+   "id": "401910063",
+   "market": "total",
+   "public_side": "over",
+   "public_name": "Over",
+   "pct": 80,
+   "money": 85,
+   "line": 225.5,
+   "start": "2026-12-01T00:30Z",
+   "matchup": "OKC @ BKN",
+   "date": "2026-11-30",
+   "result": null
+  },
+  "401910064-spread": {
+   "id": "401910064",
+   "market": "spread",
+   "public_side": "away",
+   "public_name": "Lakers",
+   "pct": 71,
+   "money": 77,
+   "line": 7.5,
+   "start": "2026-12-01T00:30Z",
+   "matchup": "LAL @ HOU",
+   "date": "2026-11-30",
+   "result": null
+  },
+  "401910064-total": {
+   "id": "401910064",
+   "market": "total",
+   "public_side": "over",
+   "public_name": "Over",
+   "pct": 84,
+   "money": 80,
+   "line": 222.5,
+   "start": "2026-12-01T00:30Z",
+   "matchup": "LAL @ HOU",
+   "date": "2026-11-30",
+   "result": null
+  },
+  "401910065-total": {
+   "id": "401910065",
+   "market": "total",
+   "public_side": "over",
+   "public_name": "Over",
+   "pct": 83,
+   "money": 93,
+   "line": 216.5,
+   "start": "2026-12-01T01:00Z",
+   "matchup": "BOS @ DAL",
+   "date": "2026-11-30",
+   "result": null
+  },
+  "401910066-total": {
+   "id": "401910066",
+   "market": "total",
+   "public_side": "over",
+   "public_name": "Over",
+   "pct": 79,
+   "money": 85,
+   "line": 223.5,
+   "start": "2026-12-01T01:00Z",
+   "matchup": "SA @ MIL",
+   "date": "2026-11-30",
+   "result": null
+  },
+  "401910067-spread": {
+   "id": "401910067",
+   "market": "spread",
+   "public_side": "away",
+   "public_name": "Pelicans",
+   "pct": 79,
+   "money": 76,
+   "line": -2.5,
+   "start": "2026-12-01T03:00Z",
+   "matchup": "NO @ SAC",
+   "date": "2026-11-30",
    "result": null
   }
  }
