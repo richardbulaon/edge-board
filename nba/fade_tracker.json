@@ -6137,8 +6137,8 @@
    "market": "spread",
    "public_side": "away",
    "public_name": "76ers",
-   "pct": 72,
-   "money": 89,
+   "pct": 74,
+   "money": 86,
    "line": -1.5,
    "start": "2026-12-05T00:00Z",
    "matchup": "PHI @ ATL",
@@ -6156,7 +6156,8 @@
    "start": "2026-12-03T00:00Z",
    "matchup": "MEM @ DET",
    "date": "2026-12-02",
-   "result": null
+   "result": "fade",
+   "final": "89-97"
   },
   "401910076-total": {
    "id": "401910076",
@@ -6169,7 +6170,8 @@
    "start": "2026-12-03T00:00Z",
    "matchup": "MEM @ DET",
    "date": "2026-12-02",
-   "result": null
+   "result": "fade",
+   "final": "89-97"
   },
   "401910077-spread": {
    "id": "401910077",
@@ -6182,7 +6184,8 @@
    "start": "2026-12-03T00:00Z",
    "matchup": "DEN @ PHI",
    "date": "2026-12-02",
-   "result": null
+   "result": "public",
+   "final": "103-119"
   },
   "401910078-total": {
    "id": "401910078",
@@ -6195,7 +6198,8 @@
    "start": "2026-12-03T00:30Z",
    "matchup": "CHA @ BOS",
    "date": "2026-12-02",
-   "result": null
+   "result": "fade",
+   "final": "99-105"
   },
   "401910079-total": {
    "id": "401910079",
@@ -6208,7 +6212,8 @@
    "start": "2026-12-03T01:00Z",
    "matchup": "ORL @ DAL",
    "date": "2026-12-02",
-   "result": null
+   "result": "fade",
+   "final": "104-96"
   },
   "401910080-total": {
    "id": "401910080",
@@ -6221,7 +6226,8 @@
    "start": "2026-12-03T01:00Z",
    "matchup": "NY @ MIL",
    "date": "2026-12-02",
-   "result": null
+   "result": "fade",
+   "final": "103-114"
   },
   "401910088-total": {
    "id": "401910088",
@@ -6234,7 +6240,8 @@
    "start": "2026-12-03T01:00Z",
    "matchup": "TOR @ SA",
    "date": "2026-12-02",
-   "result": null
+   "result": "public",
+   "final": "109-120"
   },
   "401910084-total": {
    "id": "401910084",
@@ -6247,16 +6254,17 @@
    "start": "2026-12-03T03:30Z",
    "matchup": "MIN @ LAC",
    "date": "2026-12-02",
-   "result": null
+   "result": "public",
+   "final": "124-122"
   },
   "401909452-total": {
    "id": "401909452",
    "market": "total",
    "public_side": "over",
    "public_name": "Over",
-   "pct": 73,
+   "pct": 74,
    "money": 85,
-   "line": 208.5,
+   "line": 207.5,
    "start": "2026-12-06T00:30Z",
    "matchup": "BOS @ DET",
    "date": "2026-12-05",
