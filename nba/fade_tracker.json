@@ -6137,8 +6137,8 @@
    "market": "spread",
    "public_side": "away",
    "public_name": "76ers",
-   "pct": 72,
-   "money": 81,
+   "pct": 77,
+   "money": 71,
    "line": -1.5,
    "start": "2026-12-05T00:00Z",
    "matchup": "PHI @ ATL",
@@ -6262,12 +6262,25 @@
    "market": "total",
    "public_side": "over",
    "public_name": "Over",
-   "pct": 76,
-   "money": 88,
+   "pct": 77,
+   "money": 89,
    "line": 207.5,
    "start": "2026-12-06T00:30Z",
    "matchup": "BOS @ DET",
    "date": "2026-12-05",
+   "result": null
+  },
+  "401909451-total": {
+   "id": "401909451",
+   "market": "total",
+   "public_side": "over",
+   "public_name": "Over",
+   "pct": 70,
+   "money": 76,
+   "line": 224.5,
+   "start": "2026-12-05T02:30Z",
+   "matchup": "SA @ DAL",
+   "date": "2026-12-04",
    "result": null
   }
  }
