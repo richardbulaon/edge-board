@@ -6143,7 +6143,8 @@
    "start": "2026-12-05T00:00Z",
    "matchup": "PHI @ ATL",
    "date": "2026-12-04",
-   "result": null
+   "result": "fade",
+   "final": "98-107"
   },
   "401910076-spread": {
    "id": "401910076",
@@ -6262,7 +6263,7 @@
    "market": "total",
    "public_side": "over",
    "public_name": "Over",
-   "pct": 79,
+   "pct": 80,
    "money": 91,
    "line": 206.5,
    "start": "2026-12-06T00:30Z",
@@ -6294,6 +6295,46 @@
    "start": "2026-12-05T00:00Z",
    "matchup": "PHI @ ATL",
    "date": "2026-12-04",
+   "result": "fade",
+   "final": "98-107"
+  },
+  "401937096-total": {
+   "id": "401937096",
+   "market": "total",
+   "public_side": "over",
+   "public_name": "Over",
+   "pct": 75,
+   "money": 87,
+   "line": 220.5,
+   "start": "2026-12-06T20:30Z",
+   "matchup": "PHX @ HOU",
+   "date": "2026-12-06",
+   "result": null
+  },
+  "401937101-spread": {
+   "id": "401937101",
+   "market": "spread",
+   "public_side": "away",
+   "public_name": "Lakers",
+   "pct": 85,
+   "money": 72,
+   "line": -2.5,
+   "start": "2026-12-07T00:00Z",
+   "matchup": "LAL @ OKC",
+   "date": "2026-12-06",
+   "result": null
+  },
+  "401937101-total": {
+   "id": "401937101",
+   "market": "total",
+   "public_side": "over",
+   "public_name": "Over",
+   "pct": 73,
+   "money": 72,
+   "line": 223.5,
+   "start": "2026-12-07T00:00Z",
+   "matchup": "LAL @ OKC",
+   "date": "2026-12-06",
    "result": null
   }
  }
