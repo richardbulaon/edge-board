@@ -6311,7 +6311,8 @@
    "start": "2026-12-06T20:30Z",
    "matchup": "PHX @ HOU",
    "date": "2026-12-06",
-   "result": null
+   "result": "public",
+   "final": "110-121"
   },
   "401937101-spread": {
    "id": "401937101",
@@ -6422,8 +6423,8 @@
    "market": "total",
    "public_side": "over",
    "public_name": "Over",
-   "pct": 75,
-   "money": 80,
+   "pct": 77,
+   "money": 84,
    "line": 213.5,
    "start": "2026-12-09T00:00Z",
    "matchup": "BOS @ ATL",
@@ -6448,8 +6449,8 @@
    "market": "total",
    "public_side": "over",
    "public_name": "Over",
-   "pct": 76,
-   "money": 71,
+   "pct": 75,
+   "money": 68,
    "line": 220.5,
    "start": "2026-12-09T02:30Z",
    "matchup": "SA @ MEM",
