@@ -6509,6 +6509,84 @@
    "date": "2026-12-07",
    "result": "fade",
    "final": "118-91"
+  },
+  "401937107-spread": {
+   "id": "401937107",
+   "market": "spread",
+   "public_side": "away",
+   "public_name": "Knicks",
+   "pct": 85,
+   "money": 66,
+   "line": -4.5,
+   "start": "2026-12-11T00:00Z",
+   "matchup": "NY @ CHA",
+   "date": "2026-12-10",
+   "result": null
+  },
+  "401937107-total": {
+   "id": "401937107",
+   "market": "total",
+   "public_side": "over",
+   "public_name": "Over",
+   "pct": 79,
+   "money": 94,
+   "line": 207.5,
+   "start": "2026-12-11T00:00Z",
+   "matchup": "NY @ CHA",
+   "date": "2026-12-10",
+   "result": null
+  },
+  "401937109-spread": {
+   "id": "401937109",
+   "market": "spread",
+   "public_side": "away",
+   "public_name": "Pacers",
+   "pct": 85,
+   "money": 80,
+   "line": -6.5,
+   "start": "2026-12-11T00:00Z",
+   "matchup": "IND @ WSH",
+   "date": "2026-12-10",
+   "result": null
+  },
+  "401937110-spread": {
+   "id": "401937110",
+   "market": "spread",
+   "public_side": "home",
+   "public_name": "Nets",
+   "pct": 78,
+   "money": 58,
+   "line": -1.5,
+   "start": "2026-12-11T00:30Z",
+   "matchup": "NO @ BKN",
+   "date": "2026-12-10",
+   "result": null
+  },
+  "401937113-spread": {
+   "id": "401937113",
+   "market": "spread",
+   "public_side": "away",
+   "public_name": "Thunder",
+   "pct": 86,
+   "money": 83,
+   "line": -2.5,
+   "start": "2026-12-11T02:00Z",
+   "matchup": "OKC @ PHX",
+   "date": "2026-12-10",
+   "result": null
+  },
+  "401937117-spread": {
+   "id": "401937117",
+   "market": "spread",
+   "public_side": "away",
+   "public_name": "Rockets",
+   "pct": 78,
+   "money": 68,
+   "line": -9.5,
+   "start": "2026-12-11T03:30Z",
+   "matchup": "HOU @ LAC",
+   "date": "2026-12-10",
+   "result": null
   }
  }
 }
