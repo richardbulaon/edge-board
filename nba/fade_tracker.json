@@ -6437,7 +6437,8 @@
    "start": "2026-12-09T00:00Z",
    "matchup": "BOS @ ATL",
    "date": "2026-12-08",
-   "result": null
+   "result": "fade",
+   "final": "111-97"
   },
   "401937080-spread": {
    "id": "401937080",
@@ -6450,7 +6451,8 @@
    "start": "2026-12-09T02:30Z",
    "matchup": "SA @ MEM",
    "date": "2026-12-08",
-   "result": null
+   "result": "public",
+   "final": "109-91"
   },
   "401937080-total": {
    "id": "401937080",
@@ -6463,7 +6465,8 @@
    "start": "2026-12-09T02:30Z",
    "matchup": "SA @ MEM",
    "date": "2026-12-08",
-   "result": null
+   "result": "fade",
+   "final": "109-91"
   },
   "401937104-total": {
    "id": "401937104",
