@@ -6521,7 +6521,8 @@
    "start": "2026-12-11T00:00Z",
    "matchup": "NY @ CHA",
    "date": "2026-12-10",
-   "result": null
+   "result": "public",
+   "final": "114-103"
   },
   "401937107-total": {
    "id": "401937107",
@@ -6534,7 +6535,8 @@
    "start": "2026-12-11T00:00Z",
    "matchup": "NY @ CHA",
    "date": "2026-12-10",
-   "result": null
+   "result": "public",
+   "final": "114-103"
   },
   "401937109-spread": {
    "id": "401937109",
@@ -6547,7 +6549,8 @@
    "start": "2026-12-11T00:00Z",
    "matchup": "IND @ WSH",
    "date": "2026-12-10",
-   "result": null
+   "result": "fade",
+   "final": "105-106"
   },
   "401937110-spread": {
    "id": "401937110",
@@ -6560,7 +6563,8 @@
    "start": "2026-12-11T00:30Z",
    "matchup": "NO @ BKN",
    "date": "2026-12-10",
-   "result": null
+   "result": "public",
+   "final": "116-121"
   },
   "401937113-spread": {
    "id": "401937113",
@@ -6599,7 +6603,8 @@
    "start": "2026-12-11T00:00Z",
    "matchup": "DET @ PHI",
    "date": "2026-12-10",
-   "result": null
+   "result": "fade",
+   "final": "110-93"
   },
   "401938680-total": {
    "id": "401938680",
@@ -6612,7 +6617,8 @@
    "start": "2026-12-11T00:00Z",
    "matchup": "DET @ PHI",
    "date": "2026-12-10",
-   "result": null
+   "result": "fade",
+   "final": "110-93"
   },
   "401937111-spread": {
    "id": "401937111",
@@ -6625,7 +6631,8 @@
    "start": "2026-12-11T00:30Z",
    "matchup": "CLE @ MIA",
    "date": "2026-12-10",
-   "result": null
+   "result": "public",
+   "final": "89-139"
   },
   "401938765-total": {
    "id": "401938765",
@@ -6638,7 +6645,8 @@
    "start": "2026-12-11T01:00Z",
    "matchup": "POR @ DAL",
    "date": "2026-12-10",
-   "result": null
+   "result": "fade",
+   "final": "95-129"
   },
   "401937113-total": {
    "id": "401937113",
