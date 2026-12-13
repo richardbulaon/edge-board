@@ -6759,7 +6759,8 @@
    "start": "2026-12-12T22:00Z",
    "matchup": "MIL @ MEM",
    "date": "2026-12-12",
-   "result": null
+   "result": "public",
+   "final": "103-136"
   },
   "401910090-total": {
    "id": "401910090",
@@ -6772,7 +6773,8 @@
    "start": "2026-12-12T22:00Z",
    "matchup": "MIL @ MEM",
    "date": "2026-12-12",
-   "result": null
+   "result": "public",
+   "final": "103-136"
   },
   "401910091-total": {
    "id": "401910091",
@@ -6883,12 +6885,64 @@
    "market": "total",
    "public_side": "over",
    "public_name": "Over",
-   "pct": 71,
-   "money": 74,
-   "line": 228.5,
+   "pct": 70,
+   "money": 72,
+   "line": 227.5,
    "start": "2026-12-13T03:00Z",
    "matchup": "ATL @ POR",
    "date": "2026-12-12",
+   "result": null
+  },
+  "401910098-spread": {
+   "id": "401910098",
+   "market": "spread",
+   "public_side": "away",
+   "public_name": "Celtics",
+   "pct": 73,
+   "money": 77,
+   "line": -8.5,
+   "start": "2026-12-13T20:00Z",
+   "matchup": "BOS @ BKN",
+   "date": "2026-12-13",
+   "result": null
+  },
+  "401910098-total": {
+   "id": "401910098",
+   "market": "total",
+   "public_side": "over",
+   "public_name": "Over",
+   "pct": 74,
+   "money": 66,
+   "line": 212.5,
+   "start": "2026-12-13T20:00Z",
+   "matchup": "BOS @ BKN",
+   "date": "2026-12-13",
+   "result": null
+  },
+  "401910100-total": {
+   "id": "401910100",
+   "market": "total",
+   "public_side": "over",
+   "public_name": "Over",
+   "pct": 84,
+   "money": 87,
+   "line": 218.5,
+   "start": "2026-12-13T22:00Z",
+   "matchup": "DET @ IND",
+   "date": "2026-12-13",
+   "result": null
+  },
+  "401910102-spread": {
+   "id": "401910102",
+   "market": "spread",
+   "public_side": "home",
+   "public_name": "Spurs",
+   "pct": 91,
+   "money": 75,
+   "line": -6.5,
+   "start": "2026-12-14T00:00Z",
+   "matchup": "LAC @ SA",
+   "date": "2026-12-13",
    "result": null
   }
  }
