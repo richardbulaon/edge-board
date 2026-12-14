@@ -2265,7 +2265,8 @@
    "start": "2026-12-13T18:00Z",
    "matchup": "ATL @ CLE",
    "date": "2026-12-13",
-   "result": null
+   "result": "public",
+   "final": "13-27"
   },
   "401873112-total": {
    "id": "401873112",
@@ -2278,7 +2279,8 @@
    "start": "2026-12-13T18:00Z",
    "matchup": "DEN @ NYJ",
    "date": "2026-12-13",
-   "result": null
+   "result": "public",
+   "final": "24-22"
   },
   "401873114-total": {
    "id": "401873114",
@@ -2291,7 +2293,8 @@
    "start": "2026-12-13T18:00Z",
    "matchup": "IND @ PHI",
    "date": "2026-12-13",
-   "result": null
+   "result": "fade",
+   "final": "27-0"
   },
   "401873109-spread": {
    "id": "401873109",
@@ -2318,7 +2321,8 @@
    "start": "2026-12-13T18:00Z",
    "matchup": "CHI @ MIA",
    "date": "2026-12-13",
-   "result": null
+   "result": "public",
+   "final": "29-23"
   },
   "401873116-total": {
    "id": "401873116",
@@ -2331,7 +2335,8 @@
    "start": "2026-12-13T18:00Z",
    "matchup": "TB @ BAL",
    "date": "2026-12-13",
-   "result": null
+   "result": "public",
+   "final": "33-32"
   },
   "401873115-total": {
    "id": "401873115",
@@ -2344,7 +2349,8 @@
    "start": "2026-12-13T18:00Z",
    "matchup": "NO @ CAR",
    "date": "2026-12-13",
-   "result": null
+   "result": "public",
+   "final": "35-52"
   },
   "401873118-total": {
    "id": "401873118",
@@ -2357,7 +2363,8 @@
    "start": "2026-12-13T21:05Z",
    "matchup": "LAC @ LV",
    "date": "2026-12-13",
-   "result": null
+   "result": "public",
+   "final": "41-18"
   },
   "401873121-total": {
    "id": "401873121",
@@ -2370,15 +2377,16 @@
    "start": "2026-12-13T21:25Z",
    "matchup": "NYG @ SEA",
    "date": "2026-12-13",
-   "result": null
+   "result": "public",
+   "final": "10-38"
   },
   "401873123-total": {
    "id": "401873123",
    "market": "total",
    "public_side": "over",
    "public_name": "Over",
-   "pct": 74,
-   "money": 66,
+   "pct": 77,
+   "money": 64,
    "line": 37.5,
    "start": "2026-12-15T01:15Z",
    "matchup": "PIT @ JAX",
@@ -2396,7 +2404,8 @@
    "start": "2026-12-13T18:00Z",
    "matchup": "TEN @ DET",
    "date": "2026-12-13",
-   "result": null
+   "result": "fade",
+   "final": "24-31"
   },
   "401873113-total": {
    "id": "401873113",
@@ -2409,7 +2418,8 @@
    "start": "2026-12-13T18:00Z",
    "matchup": "HOU @ WSH",
    "date": "2026-12-13",
-   "result": null
+   "result": "fade",
+   "final": "19-22"
   },
   "401873122-total": {
    "id": "401873122",
@@ -2422,7 +2432,8 @@
    "start": "2026-12-14T01:20Z",
    "matchup": "BUF @ GB",
    "date": "2026-12-13",
-   "result": null
+   "result": "public",
+   "final": "40-37"
   },
   "401873112-spread": {
    "id": "401873112",
@@ -2435,7 +2446,8 @@
    "start": "2026-12-13T18:00Z",
    "matchup": "DEN @ NYJ",
    "date": "2026-12-13",
-   "result": null
+   "result": "fade",
+   "final": "24-22"
   },
   "401873111-spread": {
    "id": "401873111",
@@ -2448,7 +2460,8 @@
    "start": "2026-12-13T18:00Z",
    "matchup": "CHI @ MIA",
    "date": "2026-12-13",
-   "result": null
+   "result": "fade",
+   "final": "29-23"
   },
   "401873122-spread": {
    "id": "401873122",
@@ -2461,7 +2474,8 @@
    "start": "2026-12-14T01:20Z",
    "matchup": "BUF @ GB",
    "date": "2026-12-13",
-   "result": null
+   "result": "public",
+   "final": "40-37"
   },
   "401873118-spread": {
    "id": "401873118",
@@ -2474,7 +2488,8 @@
    "start": "2026-12-13T21:05Z",
    "matchup": "LAC @ LV",
    "date": "2026-12-13",
-   "result": null
+   "result": "fade",
+   "final": "41-18"
   },
   "401873123-spread": {
    "id": "401873123",
@@ -2500,16 +2515,17 @@
    "start": "2026-12-13T21:25Z",
    "matchup": "LAR @ SF",
    "date": "2026-12-13",
-   "result": null
+   "result": "fade",
+   "final": "12-27"
   },
   "401873124-total": {
    "id": "401873124",
    "market": "total",
    "public_side": "over",
    "public_name": "Over",
-   "pct": 73,
-   "money": 83,
-   "line": 46.5,
+   "pct": 74,
+   "money": 80,
+   "line": 47.5,
    "start": "2026-12-18T01:15Z",
    "matchup": "SF @ LAC",
    "date": "2026-12-17",
@@ -2526,7 +2542,8 @@
    "start": "2026-12-13T18:00Z",
    "matchup": "KC @ CIN",
    "date": "2026-12-13",
-   "result": null
+   "result": "public",
+   "final": "20-30"
   },
   "401873110-spread": {
    "id": "401873110",
@@ -2539,16 +2556,17 @@
    "start": "2026-12-13T18:00Z",
    "matchup": "ATL @ CLE",
    "date": "2026-12-13",
-   "result": null
+   "result": "public",
+   "final": "13-27"
   },
   "401873124-spread": {
    "id": "401873124",
    "market": "spread",
    "public_side": "away",
    "public_name": "49ers",
-   "pct": 87,
-   "money": 93,
-   "line": -13.5,
+   "pct": 85,
+   "money": 89,
+   "line": -12.5,
    "start": "2026-12-18T01:15Z",
    "matchup": "SF @ LAC",
    "date": "2026-12-17",
@@ -2559,9 +2577,9 @@
    "market": "total",
    "public_side": "over",
    "public_name": "Over",
-   "pct": 71,
+   "pct": 72,
    "money": 80,
-   "line": 40.5,
+   "line": 38.5,
    "start": "2026-12-19T22:00Z",
    "matchup": "SEA @ PHI",
    "date": "2026-12-19",
@@ -2574,7 +2592,7 @@
    "public_name": "Over",
    "pct": 78,
    "money": 65,
-   "line": 42.5,
+   "line": 43.5,
    "start": "2026-12-20T18:00Z",
    "matchup": "MIA @ GB",
    "date": "2026-12-20",
@@ -2585,9 +2603,9 @@
    "market": "total",
    "public_side": "over",
    "public_name": "Over",
-   "pct": 74,
-   "money": 72,
-   "line": 41.5,
+   "pct": 78,
+   "money": 69,
+   "line": 39.5,
    "start": "2026-12-20T18:00Z",
    "matchup": "CLE @ NYG",
    "date": "2026-12-20",
@@ -2611,9 +2629,9 @@
    "market": "total",
    "public_side": "over",
    "public_name": "Over",
-   "pct": 74,
-   "money": 67,
-   "line": 42.5,
+   "pct": 75,
+   "money": 73,
+   "line": 45.5,
    "start": "2026-12-20T18:00Z",
    "matchup": "NO @ TB",
    "date": "2026-12-20",
@@ -2624,9 +2642,9 @@
    "market": "total",
    "public_side": "over",
    "public_name": "Over",
-   "pct": 73,
-   "money": 67,
-   "line": 41.5,
+   "pct": 74,
+   "money": 68,
+   "line": 39.5,
    "start": "2026-12-22T01:15Z",
    "matchup": "NE @ KC",
    "date": "2026-12-21",
@@ -2656,16 +2674,17 @@
    "start": "2026-12-13T18:00Z",
    "matchup": "NO @ CAR",
    "date": "2026-12-13",
-   "result": null
+   "result": "public",
+   "final": "35-52"
   },
   "401873125-spread": {
    "id": "401873125",
    "market": "spread",
    "public_side": "away",
    "public_name": "Seahawks",
-   "pct": 75,
-   "money": 89,
-   "line": -7,
+   "pct": 80,
+   "money": 92,
+   "line": -9.5,
    "start": "2026-12-19T22:00Z",
    "matchup": "SEA @ PHI",
    "date": "2026-12-19",
@@ -2676,11 +2695,37 @@
    "market": "spread",
    "public_side": "home",
    "public_name": "Packers",
-   "pct": 81,
+   "pct": 82,
    "money": 83,
-   "line": -14.5,
+   "line": -14,
    "start": "2026-12-20T18:00Z",
    "matchup": "MIA @ GB",
+   "date": "2026-12-20",
+   "result": null
+  },
+  "401873135-total": {
+   "id": "401873135",
+   "market": "total",
+   "public_side": "over",
+   "public_name": "Over",
+   "pct": 70,
+   "money": 66,
+   "line": 44.5,
+   "start": "2026-12-20T21:05Z",
+   "matchup": "NYJ @ ARI",
+   "date": "2026-12-20",
+   "result": null
+  },
+  "401873138-spread": {
+   "id": "401873138",
+   "market": "spread",
+   "public_side": "away",
+   "public_name": "Lions",
+   "pct": 72,
+   "money": 66,
+   "line": 3.5,
+   "start": "2026-12-21T01:20Z",
+   "matchup": "DET @ MIN",
    "date": "2026-12-20",
    "result": null
   }
