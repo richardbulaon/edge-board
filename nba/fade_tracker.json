@@ -7025,7 +7025,8 @@
    "start": "2026-12-15T00:00Z",
    "matchup": "TOR @ CHA",
    "date": "2026-12-14",
-   "result": null
+   "result": "fade",
+   "final": "99-110"
   },
   "401910104-total": {
    "id": "401910104",
@@ -7038,7 +7039,8 @@
    "start": "2026-12-15T00:00Z",
    "matchup": "TOR @ CHA",
    "date": "2026-12-14",
-   "result": null
+   "result": "fade",
+   "final": "99-110"
   },
   "401910106-spread": {
    "id": "401910106",
@@ -7051,7 +7053,8 @@
    "start": "2026-12-15T00:00Z",
    "matchup": "PHI @ ORL",
    "date": "2026-12-14",
-   "result": null
+   "result": "fade",
+   "final": "101-133"
   },
   "401910106-total": {
    "id": "401910106",
@@ -7064,7 +7067,8 @@
    "start": "2026-12-15T00:00Z",
    "matchup": "PHI @ ORL",
    "date": "2026-12-14",
-   "result": null
+   "result": "public",
+   "final": "101-133"
   },
   "401910109-spread": {
    "id": "401910109",
