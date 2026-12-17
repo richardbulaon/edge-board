@@ -7207,7 +7207,8 @@
    "start": "2026-12-17T00:00Z",
    "matchup": "WSH @ BOS",
    "date": "2026-12-16",
-   "result": null
+   "result": "fade",
+   "final": "114-119"
   },
   "401910117-total": {
    "id": "401910117",
@@ -7220,7 +7221,8 @@
    "start": "2026-12-17T00:00Z",
    "matchup": "WSH @ BOS",
    "date": "2026-12-16",
-   "result": null
+   "result": "public",
+   "final": "114-119"
   },
   "401910118-total": {
    "id": "401910118",
@@ -7233,7 +7235,8 @@
    "start": "2026-12-17T00:00Z",
    "matchup": "LAC @ CHA",
    "date": "2026-12-16",
-   "result": null
+   "result": "fade",
+   "final": "86-109"
   },
   "401910119-spread": {
    "id": "401910119",
@@ -7246,7 +7249,8 @@
    "start": "2026-12-17T00:00Z",
    "matchup": "PHX @ DET",
    "date": "2026-12-16",
-   "result": null
+   "result": "fade",
+   "final": "120-108"
   },
   "401910119-total": {
    "id": "401910119",
@@ -7259,7 +7263,8 @@
    "start": "2026-12-17T00:00Z",
    "matchup": "PHX @ DET",
    "date": "2026-12-16",
-   "result": null
+   "result": "public",
+   "final": "120-108"
   },
   "401910125-spread": {
    "id": "401910125",
@@ -7272,7 +7277,8 @@
    "start": "2026-12-17T01:00Z",
    "matchup": "MIA @ MEM",
    "date": "2026-12-16",
-   "result": null
+   "result": "fade",
+   "final": "106-113"
   },
   "401910120-total": {
    "id": "401910120",
@@ -7285,7 +7291,8 @@
    "start": "2026-12-17T00:00Z",
    "matchup": "GS @ IND",
    "date": "2026-12-16",
-   "result": null
+   "result": "public",
+   "final": "106-129"
   },
   "401910121-total": {
    "id": "401910121",
@@ -7298,7 +7305,8 @@
    "start": "2026-12-17T00:00Z",
    "matchup": "CLE @ ORL",
    "date": "2026-12-16",
-   "result": null
+   "result": "public",
+   "final": "130-112"
   },
   "401910122-spread": {
    "id": "401910122",
@@ -7311,7 +7319,8 @@
    "start": "2026-12-17T00:30Z",
    "matchup": "DAL @ BKN",
    "date": "2026-12-16",
-   "result": null
+   "result": "public",
+   "final": "124-118"
   },
   "401910122-total": {
    "id": "401910122",
@@ -7324,7 +7333,8 @@
    "start": "2026-12-17T00:30Z",
    "matchup": "DAL @ BKN",
    "date": "2026-12-16",
-   "result": null
+   "result": "public",
+   "final": "124-118"
   },
   "401910123-spread": {
    "id": "401910123",
@@ -7337,7 +7347,8 @@
    "start": "2026-12-17T00:30Z",
    "matchup": "SA @ TOR",
    "date": "2026-12-16",
-   "result": null
+   "result": "public",
+   "final": "106-93"
   },
   "401910123-total": {
    "id": "401910123",
@@ -7350,7 +7361,8 @@
    "start": "2026-12-17T00:30Z",
    "matchup": "SA @ TOR",
    "date": "2026-12-16",
-   "result": null
+   "result": "fade",
+   "final": "106-93"
   },
   "401910124-spread": {
    "id": "401910124",
@@ -7363,7 +7375,8 @@
    "start": "2026-12-17T01:00Z",
    "matchup": "UTAH @ CHI",
    "date": "2026-12-16",
-   "result": null
+   "result": "public",
+   "final": "96-131"
   },
   "401910125-total": {
    "id": "401910125",
@@ -7376,7 +7389,8 @@
    "start": "2026-12-17T01:00Z",
    "matchup": "MIA @ MEM",
    "date": "2026-12-16",
-   "result": null
+   "result": "fade",
+   "final": "106-113"
   },
   "401910126-total": {
    "id": "401910126",
@@ -7389,7 +7403,8 @@
    "start": "2026-12-17T01:00Z",
    "matchup": "NY @ NO",
    "date": "2026-12-16",
-   "result": null
+   "result": "public",
+   "final": "114-113"
   },
   "401910127-total": {
    "id": "401910127",
@@ -7402,7 +7417,8 @@
    "start": "2026-12-17T01:00Z",
    "matchup": "SAC @ OKC",
    "date": "2026-12-16",
-   "result": null
+   "result": "fade",
+   "final": "102-113"
   },
   "401910128-total": {
    "id": "401910128",
@@ -7415,6 +7431,33 @@
    "start": "2026-12-17T01:30Z",
    "matchup": "MIL @ HOU",
    "date": "2026-12-16",
+   "result": "public",
+   "final": "111-122"
+  },
+  "401910130-total": {
+   "id": "401910130",
+   "market": "total",
+   "public_side": "over",
+   "public_name": "Over",
+   "pct": 73,
+   "money": 71,
+   "line": 226.5,
+   "start": "2026-12-18T00:00Z",
+   "matchup": "POR @ IND",
+   "date": "2026-12-17",
+   "result": null
+  },
+  "401910131-total": {
+   "id": "401910131",
+   "market": "total",
+   "public_side": "over",
+   "public_name": "Over",
+   "pct": 74,
+   "money": 76,
+   "line": 224.5,
+   "start": "2026-12-18T00:00Z",
+   "matchup": "DAL @ PHI",
+   "date": "2026-12-17",
    "result": null
   }
  }
