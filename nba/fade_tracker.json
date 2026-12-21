@@ -7879,7 +7879,8 @@
    "start": "2026-12-21T00:00Z",
    "matchup": "SA @ NO",
    "date": "2026-12-20",
-   "result": null
+   "result": "fade",
+   "final": "109-96"
   },
   "401910156-total": {
    "id": "401910156",
@@ -7892,7 +7893,8 @@
    "start": "2026-12-21T01:00Z",
    "matchup": "DET @ BOS",
    "date": "2026-12-20",
-   "result": null
+   "result": "public",
+   "final": "115-118"
   },
   "401910158-total": {
    "id": "401910158",
@@ -7905,7 +7907,8 @@
    "start": "2026-12-21T03:00Z",
    "matchup": "IND @ LAC",
    "date": "2026-12-20",
-   "result": null
+   "result": "public",
+   "final": "132-124"
   },
   "401910149-total": {
    "id": "401910149",
@@ -7946,7 +7949,8 @@
    "start": "2026-12-21T00:00Z",
    "matchup": "OKC @ ATL",
    "date": "2026-12-20",
-   "result": null
+   "result": "public",
+   "final": "120-110"
   },
   "401910156-spread": {
    "id": "401910156",
@@ -7959,7 +7963,8 @@
    "start": "2026-12-21T01:00Z",
    "matchup": "DET @ BOS",
    "date": "2026-12-20",
-   "result": null
+   "result": "fade",
+   "final": "115-118"
   },
   "401910157-spread": {
    "id": "401910157",
@@ -7972,7 +7977,8 @@
    "start": "2026-12-21T01:00Z",
    "matchup": "GS @ MIL",
    "date": "2026-12-20",
-   "result": null
+   "result": "public",
+   "final": "116-101"
   },
   "401910157-total": {
    "id": "401910157",
@@ -7985,7 +7991,8 @@
    "start": "2026-12-21T01:00Z",
    "matchup": "GS @ MIL",
    "date": "2026-12-20",
-   "result": null
+   "result": "fade",
+   "final": "116-101"
   },
   "401910159-spread": {
    "id": "401910159",
@@ -7993,8 +8000,8 @@
    "public_side": "away",
    "public_name": "76ers",
    "pct": 80,
-   "money": 76,
-   "line": -1.5,
+   "money": 82,
+   "line": -2.5,
    "start": "2026-12-22T00:00Z",
    "matchup": "PHI @ CHA",
    "date": "2026-12-21",
@@ -8005,11 +8012,102 @@
    "market": "total",
    "public_side": "over",
    "public_name": "Over",
-   "pct": 79,
-   "money": 88,
-   "line": 211.5,
+   "pct": 88,
+   "money": 93,
+   "line": 212.5,
    "start": "2026-12-22T00:00Z",
    "matchup": "PHI @ CHA",
+   "date": "2026-12-21",
+   "result": null
+  },
+  "401910160-total": {
+   "id": "401910160",
+   "market": "total",
+   "public_side": "over",
+   "public_name": "Over",
+   "pct": 84,
+   "money": 79,
+   "line": 219.5,
+   "start": "2026-12-22T00:00Z",
+   "matchup": "NY @ CLE",
+   "date": "2026-12-21",
+   "result": null
+  },
+  "401910161-total": {
+   "id": "401910161",
+   "market": "total",
+   "public_side": "over",
+   "public_name": "Over",
+   "pct": 75,
+   "money": 66,
+   "line": 217.5,
+   "start": "2026-12-22T00:00Z",
+   "matchup": "SAC @ ORL",
+   "date": "2026-12-21",
+   "result": null
+  },
+  "401910162-total": {
+   "id": "401910162",
+   "market": "total",
+   "public_side": "over",
+   "public_name": "Over",
+   "pct": 82,
+   "money": 80,
+   "line": 221.5,
+   "start": "2026-12-22T00:30Z",
+   "matchup": "POR @ BKN",
+   "date": "2026-12-21",
+   "result": null
+  },
+  "401910164-total": {
+   "id": "401910164",
+   "market": "total",
+   "public_side": "over",
+   "public_name": "Over",
+   "pct": 81,
+   "money": 85,
+   "line": 221.5,
+   "start": "2026-12-22T01:00Z",
+   "matchup": "PHX @ MIN",
+   "date": "2026-12-21",
+   "result": null
+  },
+  "401910166-total": {
+   "id": "401910166",
+   "market": "total",
+   "public_side": "over",
+   "public_name": "Over",
+   "pct": 80,
+   "money": 58,
+   "line": 223.5,
+   "start": "2026-12-22T01:00Z",
+   "matchup": "MIL @ SA",
+   "date": "2026-12-21",
+   "result": null
+  },
+  "401910167-total": {
+   "id": "401910167",
+   "market": "total",
+   "public_side": "over",
+   "public_name": "Over",
+   "pct": 85,
+   "money": 89,
+   "line": 229.5,
+   "start": "2026-12-22T03:00Z",
+   "matchup": "IND @ LAL",
+   "date": "2026-12-21",
+   "result": null
+  },
+  "401910168-total": {
+   "id": "401910168",
+   "market": "total",
+   "public_side": "over",
+   "public_name": "Over",
+   "pct": 71,
+   "money": 74,
+   "line": 230.5,
+   "start": "2026-12-22T03:30Z",
+   "matchup": "DEN @ LAC",
    "date": "2026-12-21",
    "result": null
   }
