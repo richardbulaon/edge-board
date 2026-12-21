@@ -7851,7 +7851,8 @@
    "start": "2026-12-20T21:00Z",
    "matchup": "PHX @ MEM",
    "date": "2026-12-20",
-   "result": null
+   "result": "fade",
+   "final": "105-96"
   },
   "401910153-spread": {
    "id": "401910153",
@@ -7864,7 +7865,8 @@
    "start": "2026-12-20T23:00Z",
    "matchup": "SAC @ MIA",
    "date": "2026-12-20",
-   "result": null
+   "result": "fade",
+   "final": "107-119"
   },
   "401910155-total": {
    "id": "401910155",
@@ -7897,9 +7899,9 @@
    "market": "total",
    "public_side": "over",
    "public_name": "Over",
-   "pct": 79,
-   "money": 77,
-   "line": 224.5,
+   "pct": 77,
+   "money": 79,
+   "line": 225.5,
    "start": "2026-12-21T03:00Z",
    "matchup": "IND @ LAC",
    "date": "2026-12-20",
@@ -7930,7 +7932,8 @@
    "start": "2026-12-20T23:00Z",
    "matchup": "SAC @ MIA",
    "date": "2026-12-20",
-   "result": null
+   "result": "fade",
+   "final": "107-119"
   },
   "401910154-total": {
    "id": "401910154",
@@ -7982,6 +7985,32 @@
    "start": "2026-12-21T01:00Z",
    "matchup": "GS @ MIL",
    "date": "2026-12-20",
+   "result": null
+  },
+  "401910159-spread": {
+   "id": "401910159",
+   "market": "spread",
+   "public_side": "away",
+   "public_name": "76ers",
+   "pct": 80,
+   "money": 76,
+   "line": -1.5,
+   "start": "2026-12-22T00:00Z",
+   "matchup": "PHI @ CHA",
+   "date": "2026-12-21",
+   "result": null
+  },
+  "401910159-total": {
+   "id": "401910159",
+   "market": "total",
+   "public_side": "over",
+   "public_name": "Over",
+   "pct": 79,
+   "money": 88,
+   "line": 211.5,
+   "start": "2026-12-22T00:00Z",
+   "matchup": "PHI @ CHA",
+   "date": "2026-12-21",
    "result": null
   }
  }
