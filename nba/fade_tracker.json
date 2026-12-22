@@ -8005,7 +8005,8 @@
    "start": "2026-12-22T00:00Z",
    "matchup": "PHI @ CHA",
    "date": "2026-12-21",
-   "result": null
+   "result": "fade",
+   "final": "96-107"
   },
   "401910159-total": {
    "id": "401910159",
@@ -8018,7 +8019,8 @@
    "start": "2026-12-22T00:00Z",
    "matchup": "PHI @ CHA",
    "date": "2026-12-21",
-   "result": null
+   "result": "fade",
+   "final": "96-107"
   },
   "401910160-total": {
    "id": "401910160",
@@ -8031,7 +8033,8 @@
    "start": "2026-12-22T00:00Z",
    "matchup": "NY @ CLE",
    "date": "2026-12-21",
-   "result": null
+   "result": "fade",
+   "final": "100-107"
   },
   "401910161-total": {
    "id": "401910161",
@@ -8044,7 +8047,8 @@
    "start": "2026-12-22T00:00Z",
    "matchup": "SAC @ ORL",
    "date": "2026-12-21",
-   "result": null
+   "result": "public",
+   "final": "103-136"
   },
   "401910162-total": {
    "id": "401910162",
@@ -8057,7 +8061,8 @@
    "start": "2026-12-22T00:30Z",
    "matchup": "POR @ BKN",
    "date": "2026-12-21",
-   "result": null
+   "result": "fade",
+   "final": "95-112"
   },
   "401910164-total": {
    "id": "401910164",
@@ -8070,7 +8075,8 @@
    "start": "2026-12-22T01:00Z",
    "matchup": "PHX @ MIN",
    "date": "2026-12-21",
-   "result": null
+   "result": "public",
+   "final": "119-113"
   },
   "401910166-total": {
    "id": "401910166",
@@ -8083,7 +8089,8 @@
    "start": "2026-12-22T01:00Z",
    "matchup": "MIL @ SA",
    "date": "2026-12-21",
-   "result": null
+   "result": "fade",
+   "final": "103-118"
   },
   "401910167-total": {
    "id": "401910167",
@@ -8096,7 +8103,8 @@
    "start": "2026-12-22T03:00Z",
    "matchup": "IND @ LAL",
    "date": "2026-12-21",
-   "result": null
+   "result": "fade",
+   "final": "108-109"
   },
   "401910168-total": {
    "id": "401910168",
@@ -8109,6 +8117,59 @@
    "start": "2026-12-22T03:30Z",
    "matchup": "DEN @ LAC",
    "date": "2026-12-21",
+   "result": "fade",
+   "final": "126-88"
+  },
+  "401910169-total": {
+   "id": "401910169",
+   "market": "total",
+   "public_side": "over",
+   "public_name": "Over",
+   "pct": 80,
+   "money": 79,
+   "line": 220.5,
+   "start": "2026-12-23T00:00Z",
+   "matchup": "TOR @ WSH",
+   "date": "2026-12-22",
+   "result": null
+  },
+  "401910170-total": {
+   "id": "401910170",
+   "market": "total",
+   "public_side": "over",
+   "public_name": "Over",
+   "pct": 86,
+   "money": 90,
+   "line": 218.5,
+   "start": "2026-12-23T01:00Z",
+   "matchup": "DET @ OKC",
+   "date": "2026-12-22",
+   "result": null
+  },
+  "401910171-total": {
+   "id": "401910171",
+   "market": "total",
+   "public_side": "over",
+   "public_name": "Over",
+   "pct": 78,
+   "money": 83,
+   "line": 227.5,
+   "start": "2026-12-23T03:30Z",
+   "matchup": "DAL @ GS",
+   "date": "2026-12-22",
+   "result": null
+  },
+  "401909100-spread": {
+   "id": "401909100",
+   "market": "spread",
+   "public_side": "home",
+   "public_name": "Timberwolves",
+   "pct": 74,
+   "money": 80,
+   "line": -4.5,
+   "start": "2026-12-26T01:00Z",
+   "matchup": "OKC @ MIN",
+   "date": "2026-12-25",
    "result": null
   }
  }
