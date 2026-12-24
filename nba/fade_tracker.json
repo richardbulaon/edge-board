@@ -8167,7 +8167,7 @@
    "market": "spread",
    "public_side": "home",
    "public_name": "Timberwolves",
-   "pct": 72,
+   "pct": 71,
    "money": 79,
    "line": -4.5,
    "start": "2026-12-26T01:00Z",
@@ -8200,7 +8200,8 @@
    "start": "2026-12-24T00:00Z",
    "matchup": "CHA @ ORL",
    "date": "2026-12-23",
-   "result": null
+   "result": "public",
+   "final": "129-114"
   },
   "401910175-total": {
    "id": "401910175",
@@ -8213,7 +8214,8 @@
    "start": "2026-12-24T00:30Z",
    "matchup": "POR @ BOS",
    "date": "2026-12-23",
-   "result": null
+   "result": "fade",
+   "final": "104-107"
   },
   "401910176-total": {
    "id": "401910176",
@@ -8226,7 +8228,8 @@
    "start": "2026-12-24T00:30Z",
    "matchup": "SA @ BKN",
    "date": "2026-12-23",
-   "result": null
+   "result": "fade",
+   "final": "94-90"
   },
   "401910183-total": {
    "id": "401910183",
@@ -8239,7 +8242,8 @@
    "start": "2026-12-24T02:00Z",
    "matchup": "IND @ PHX",
    "date": "2026-12-23",
-   "result": null
+   "result": "fade",
+   "final": "111-82"
   },
   "401910172-total": {
    "id": "401910172",
@@ -8252,7 +8256,8 @@
    "start": "2026-12-24T00:00Z",
    "matchup": "DET @ ATL",
    "date": "2026-12-23",
-   "result": null
+   "result": "public",
+   "final": "102-129"
   },
   "401910178-total": {
    "id": "401910178",
@@ -8265,7 +8270,8 @@
    "start": "2026-12-24T00:30Z",
    "matchup": "UTAH @ NY",
    "date": "2026-12-23",
-   "result": null
+   "result": "public",
+   "final": "127-114"
   },
   "401910179-total": {
    "id": "401910179",
@@ -8278,7 +8284,8 @@
    "start": "2026-12-24T00:30Z",
    "matchup": "HOU @ PHI",
    "date": "2026-12-23",
-   "result": null
+   "result": "fade",
+   "final": "124-97"
   },
   "401910180-total": {
    "id": "401910180",
@@ -8291,7 +8298,8 @@
    "start": "2026-12-24T01:00Z",
    "matchup": "TOR @ MEM",
    "date": "2026-12-23",
-   "result": null
+   "result": "public",
+   "final": "104-141"
   },
   "401910182-total": {
    "id": "401910182",
@@ -8304,7 +8312,8 @@
    "start": "2026-12-24T01:00Z",
    "matchup": "OKC @ NO",
    "date": "2026-12-23",
-   "result": null
+   "result": "fade",
+   "final": "108-98"
   },
   "401910185-spread": {
    "id": "401910185",
@@ -8317,7 +8326,8 @@
    "start": "2026-12-24T03:00Z",
    "matchup": "DAL @ SAC",
    "date": "2026-12-23",
-   "result": null
+   "result": "fade",
+   "final": "117-111"
   },
   "401910185-total": {
    "id": "401910185",
@@ -8330,7 +8340,8 @@
    "start": "2026-12-24T03:00Z",
    "matchup": "DAL @ SAC",
    "date": "2026-12-23",
-   "result": null
+   "result": "public",
+   "final": "117-111"
   },
   "401910186-total": {
    "id": "401910186",
@@ -8343,7 +8354,8 @@
    "start": "2026-12-24T03:30Z",
    "matchup": "GS @ LAC",
    "date": "2026-12-23",
-   "result": null
+   "result": "fade",
+   "final": "109-114"
   },
   "401910184-total": {
    "id": "401910184",
@@ -8356,7 +8368,8 @@
    "start": "2026-12-24T03:00Z",
    "matchup": "DEN @ LAL",
    "date": "2026-12-23",
-   "result": null
+   "result": "public",
+   "final": "132-110"
   }
  }
 }
