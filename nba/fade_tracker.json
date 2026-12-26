@@ -8173,7 +8173,8 @@
    "start": "2026-12-26T01:00Z",
    "matchup": "OKC @ MIN",
    "date": "2026-12-25",
-   "result": null
+   "result": "fade",
+   "final": "114-107"
   },
   "401910170-spread": {
    "id": "401910170",
@@ -8370,6 +8371,84 @@
    "date": "2026-12-23",
    "result": "public",
    "final": "132-110"
+  },
+  "401910188-total": {
+   "id": "401910188",
+   "market": "total",
+   "public_side": "over",
+   "public_name": "Over",
+   "pct": 71,
+   "money": 83,
+   "line": 215.5,
+   "start": "2026-12-26T20:30Z",
+   "matchup": "CHA @ ATL",
+   "date": "2026-12-26",
+   "result": null
+  },
+  "401910191-total": {
+   "id": "401910191",
+   "market": "total",
+   "public_side": "over",
+   "public_name": "Over",
+   "pct": 80,
+   "money": 86,
+   "line": 215.5,
+   "start": "2026-12-27T00:00Z",
+   "matchup": "TOR @ ORL",
+   "date": "2026-12-26",
+   "result": null
+  },
+  "401910192-total": {
+   "id": "401910192",
+   "market": "total",
+   "public_side": "over",
+   "public_name": "Over",
+   "pct": 70,
+   "money": 71,
+   "line": 227.5,
+   "start": "2026-12-27T01:00Z",
+   "matchup": "DET @ CHI",
+   "date": "2026-12-26",
+   "result": null
+  },
+  "401910193-spread": {
+   "id": "401910193",
+   "market": "spread",
+   "public_side": "home",
+   "public_name": "Mavericks",
+   "pct": 74,
+   "money": 79,
+   "line": -3.5,
+   "start": "2026-12-27T01:00Z",
+   "matchup": "PHX @ DAL",
+   "date": "2026-12-26",
+   "result": null
+  },
+  "401910193-total": {
+   "id": "401910193",
+   "market": "total",
+   "public_side": "over",
+   "public_name": "Over",
+   "pct": 73,
+   "money": 65,
+   "line": 222.5,
+   "start": "2026-12-27T01:00Z",
+   "matchup": "PHX @ DAL",
+   "date": "2026-12-26",
+   "result": null
+  },
+  "401910194-total": {
+   "id": "401910194",
+   "market": "total",
+   "public_side": "over",
+   "public_name": "Over",
+   "pct": 75,
+   "money": 82,
+   "line": 220.5,
+   "start": "2026-12-27T03:30Z",
+   "matchup": "MEM @ LAC",
+   "date": "2026-12-26",
+   "result": null
   }
  }
 }
