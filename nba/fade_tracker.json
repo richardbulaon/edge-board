@@ -8416,8 +8416,8 @@
    "market": "spread",
    "public_side": "home",
    "public_name": "Mavericks",
-   "pct": 74,
-   "money": 79,
+   "pct": 77,
+   "money": 68,
    "line": -3.5,
    "start": "2026-12-27T01:00Z",
    "matchup": "PHX @ DAL",
@@ -8447,6 +8447,32 @@
    "line": 220.5,
    "start": "2026-12-27T03:30Z",
    "matchup": "MEM @ LAC",
+   "date": "2026-12-26",
+   "result": null
+  },
+  "401910188-spread": {
+   "id": "401910188",
+   "market": "spread",
+   "public_side": "home",
+   "public_name": "Hawks",
+   "pct": 70,
+   "money": 65,
+   "line": -5.5,
+   "start": "2026-12-26T20:30Z",
+   "matchup": "CHA @ ATL",
+   "date": "2026-12-26",
+   "result": null
+  },
+  "401910191-spread": {
+   "id": "401910191",
+   "market": "spread",
+   "public_side": "home",
+   "public_name": "Magic",
+   "pct": 75,
+   "money": 73,
+   "line": -3.5,
+   "start": "2026-12-27T00:00Z",
+   "matchup": "TOR @ ORL",
    "date": "2026-12-26",
    "result": null
   }
