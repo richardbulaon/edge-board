@@ -8383,7 +8383,8 @@
    "start": "2026-12-26T20:30Z",
    "matchup": "CHA @ ATL",
    "date": "2026-12-26",
-   "result": null
+   "result": "public",
+   "final": "111-107"
   },
   "401910191-total": {
    "id": "401910191",
@@ -8461,7 +8462,8 @@
    "start": "2026-12-26T20:30Z",
    "matchup": "CHA @ ATL",
    "date": "2026-12-26",
-   "result": null
+   "result": "fade",
+   "final": "111-107"
   },
   "401910191-spread": {
    "id": "401910191",
@@ -8474,6 +8476,19 @@
    "start": "2026-12-27T00:00Z",
    "matchup": "TOR @ ORL",
    "date": "2026-12-26",
+   "result": null
+  },
+  "401910195-total": {
+   "id": "401910195",
+   "market": "total",
+   "public_side": "over",
+   "public_name": "Over",
+   "pct": 71,
+   "money": 82,
+   "line": 216.5,
+   "start": "2026-12-27T20:30Z",
+   "matchup": "OKC @ HOU",
+   "date": "2026-12-27",
    "result": null
   }
  }
