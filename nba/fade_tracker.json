@@ -8495,7 +8495,8 @@
    "start": "2026-12-27T20:30Z",
    "matchup": "OKC @ HOU",
    "date": "2026-12-27",
-   "result": null
+   "result": "public",
+   "final": "119-102"
   },
   "401910196-spread": {
    "id": "401910196",
@@ -8606,9 +8607,9 @@
    "market": "total",
    "public_side": "over",
    "public_name": "Over",
-   "pct": 71,
+   "pct": 70,
    "money": 71,
-   "line": 221.5,
+   "line": 219.5,
    "start": "2026-12-28T02:00Z",
    "matchup": "PHI @ LAC",
    "date": "2026-12-27",
