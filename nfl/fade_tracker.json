@@ -3077,7 +3077,8 @@
    "start": "2026-12-27T21:25Z",
    "matchup": "SF @ KC",
    "date": "2026-12-27",
-   "result": null
+   "result": "fade",
+   "final": "9-20"
   },
   "401873145-spread": {
    "id": "401873145",
@@ -3118,7 +3119,8 @@
    "start": "2026-12-27T21:25Z",
    "matchup": "SF @ KC",
    "date": "2026-12-27",
-   "result": null
+   "result": "fade",
+   "final": "9-20"
   },
   "401873151-spread": {
    "id": "401873151",
@@ -3233,7 +3235,7 @@
    "public_name": "Over",
    "pct": 83,
    "money": 84,
-   "line": 39.5,
+   "line": 38.5,
    "start": "2027-01-04T01:20Z",
    "matchup": "DEN @ NE",
    "date": "2027-01-03",
@@ -3273,8 +3275,8 @@
    "public_side": "over",
    "public_name": "Over",
    "pct": 71,
-   "money": 76,
-   "line": 40.5,
+   "money": 75,
+   "line": 39.5,
    "start": "2027-01-03T18:00Z",
    "matchup": "IND @ CLE",
    "date": "2027-01-03",
@@ -3369,7 +3371,8 @@
    "start": "2026-12-27T21:05Z",
    "matchup": "TEN @ LV",
    "date": "2026-12-27",
-   "result": null
+   "result": "fade",
+   "final": "10-16"
   },
   "401873158-spread": {
    "id": "401873158",
@@ -3377,7 +3380,7 @@
    "public_side": "away",
    "public_name": "Chiefs",
    "pct": 70,
-   "money": 65,
+   "money": 67,
    "line": -7.5,
    "start": "2027-01-03T01:00Z",
    "matchup": "KC @ LAC",
@@ -3391,7 +3394,7 @@
    "public_name": "Vikings",
    "pct": 76,
    "money": 89,
-   "line": -4.5,
+   "line": -3.5,
    "start": "2027-01-03T18:00Z",
    "matchup": "MIN @ NYJ",
    "date": "2027-01-03",
@@ -3402,9 +3405,9 @@
    "market": "spread",
    "public_side": "away",
    "public_name": "Bills",
-   "pct": 72,
-   "money": 61,
-   "line": -16.5,
+   "pct": 74,
+   "money": 63,
+   "line": -14.5,
    "start": "2027-01-03T18:00Z",
    "matchup": "BUF @ MIA",
    "date": "2027-01-03",
@@ -3433,6 +3436,32 @@
    "line": 2.5,
    "start": "2027-01-03T18:00Z",
    "matchup": "NYG @ DAL",
+   "date": "2027-01-03",
+   "result": null
+  },
+  "401873162-spread": {
+   "id": "401873162",
+   "market": "spread",
+   "public_side": "home",
+   "public_name": "Browns",
+   "pct": 70,
+   "money": 68,
+   "line": -5.5,
+   "start": "2027-01-03T18:00Z",
+   "matchup": "IND @ CLE",
+   "date": "2027-01-03",
+   "result": null
+  },
+  "401873159-spread": {
+   "id": "401873159",
+   "market": "spread",
+   "public_side": "away",
+   "public_name": "Rams",
+   "pct": 76,
+   "money": 75,
+   "line": -3.5,
+   "start": "2027-01-03T18:00Z",
+   "matchup": "LAR @ TB",
    "date": "2027-01-03",
    "result": null
   }
