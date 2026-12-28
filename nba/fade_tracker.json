@@ -8719,6 +8719,19 @@
    "matchup": "GS @ PHX",
    "date": "2026-12-28",
    "result": null
+  },
+  "401910210-spread": {
+   "id": "401910210",
+   "market": "spread",
+   "public_side": "home",
+   "public_name": "Nuggets",
+   "pct": 70,
+   "money": 63,
+   "line": -5.5,
+   "start": "2026-12-29T03:30Z",
+   "matchup": "MIN @ DEN",
+   "date": "2026-12-28",
+   "result": null
   }
  }
 }
