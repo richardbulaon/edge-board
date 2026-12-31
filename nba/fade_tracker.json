@@ -8845,7 +8845,8 @@
    "start": "2026-12-31T00:00Z",
    "matchup": "NO @ DET",
    "date": "2026-12-30",
-   "result": null
+   "result": "fade",
+   "final": "97-115"
   },
   "401910222-total": {
    "id": "401910222",
@@ -8897,6 +8898,32 @@
    "start": "2026-12-31T03:00Z",
    "matchup": "HOU @ GS",
    "date": "2026-12-30",
+   "result": null
+  },
+  "401910226-total": {
+   "id": "401910226",
+   "market": "total",
+   "public_side": "over",
+   "public_name": "Over",
+   "pct": 78,
+   "money": 80,
+   "line": 208.5,
+   "start": "2026-12-31T18:00Z",
+   "matchup": "SA @ CHA",
+   "date": "2026-12-31",
+   "result": null
+  },
+  "401910229-total": {
+   "id": "401910229",
+   "market": "total",
+   "public_side": "over",
+   "public_name": "Over",
+   "pct": 73,
+   "money": 54,
+   "line": 217.5,
+   "start": "2026-12-31T20:00Z",
+   "matchup": "ORL @ IND",
+   "date": "2026-12-31",
    "result": null
   }
  }
