@@ -8957,7 +8957,8 @@
    "start": "2026-12-31T23:00Z",
    "matchup": "BKN @ SAC",
    "date": "2026-12-31",
-   "result": null
+   "result": "public",
+   "final": "129-105"
   },
   "401910234-total": {
    "id": "401910234",
@@ -8970,7 +8971,8 @@
    "start": "2027-01-01T02:00Z",
    "matchup": "NY @ PHX",
    "date": "2026-12-31",
-   "result": null
+   "result": "public",
+   "final": "102-121"
   },
   "401910232-spread": {
    "id": "401910232",
@@ -8983,7 +8985,8 @@
    "start": "2027-01-01T01:00Z",
    "matchup": "LAL @ NO",
    "date": "2026-12-31",
-   "result": null
+   "result": "fade",
+   "final": "116-111"
   },
   "401910233-total": {
    "id": "401910233",
@@ -8996,6 +8999,124 @@
    "start": "2027-01-01T01:00Z",
    "matchup": "MIA @ OKC",
    "date": "2026-12-31",
+   "result": "fade",
+   "final": "109-114"
+  },
+  "401910235-spread": {
+   "id": "401910235",
+   "market": "spread",
+   "public_side": "away",
+   "public_name": "Spurs",
+   "pct": 76,
+   "money": 81,
+   "line": -12.5,
+   "start": "2027-01-01T22:00Z",
+   "matchup": "SA @ WSH",
+   "date": "2027-01-01",
+   "result": null
+  },
+  "401910235-total": {
+   "id": "401910235",
+   "market": "total",
+   "public_side": "over",
+   "public_name": "Over",
+   "pct": 89,
+   "money": 82,
+   "line": 217.5,
+   "start": "2027-01-01T22:00Z",
+   "matchup": "SA @ WSH",
+   "date": "2027-01-01",
+   "result": null
+  },
+  "401910236-total": {
+   "id": "401910236",
+   "market": "total",
+   "public_side": "over",
+   "public_name": "Over",
+   "pct": 88,
+   "money": 86,
+   "line": 210.5,
+   "start": "2027-01-02T00:30Z",
+   "matchup": "ORL @ DET",
+   "date": "2027-01-01",
+   "result": null
+  },
+  "401910237-total": {
+   "id": "401910237",
+   "market": "total",
+   "public_side": "over",
+   "public_name": "Over",
+   "pct": 88,
+   "money": 89,
+   "line": 217.5,
+   "start": "2027-01-02T00:30Z",
+   "matchup": "LAC @ TOR",
+   "date": "2027-01-01",
+   "result": null
+  },
+  "401910238-total": {
+   "id": "401910238",
+   "market": "total",
+   "public_side": "over",
+   "public_name": "Over",
+   "pct": 78,
+   "money": 74,
+   "line": 226.5,
+   "start": "2027-01-02T01:00Z",
+   "matchup": "PHI @ MIL",
+   "date": "2027-01-01",
+   "result": null
+  },
+  "401910239-spread": {
+   "id": "401910239",
+   "market": "spread",
+   "public_side": "away",
+   "public_name": "Mavericks",
+   "pct": 81,
+   "money": 85,
+   "line": 14.5,
+   "start": "2027-01-02T01:30Z",
+   "matchup": "DAL @ HOU",
+   "date": "2027-01-01",
+   "result": null
+  },
+  "401910239-total": {
+   "id": "401910239",
+   "market": "total",
+   "public_side": "over",
+   "public_name": "Over",
+   "pct": 84,
+   "money": 79,
+   "line": 220.5,
+   "start": "2027-01-02T01:30Z",
+   "matchup": "DAL @ HOU",
+   "date": "2027-01-01",
+   "result": null
+  },
+  "401910240-spread": {
+   "id": "401910240",
+   "market": "spread",
+   "public_side": "away",
+   "public_name": "Celtics",
+   "pct": 81,
+   "money": 74,
+   "line": -8.5,
+   "start": "2027-01-02T02:30Z",
+   "matchup": "BOS @ UTAH",
+   "date": "2027-01-01",
+   "result": null
+  },
+  "401910240-total": {
+   "id": "401910240",
+   "market": "total",
+   "public_side": "over",
+   "public_name": "Over",
+   "pct": 87,
+   "money": 90,
+   "line": 225.5,
+   "start": "2027-01-02T02:30Z",
+   "matchup": "BOS @ UTAH",
+   "date": "2027-01-01",
    "result": null
   }
  }
