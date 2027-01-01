@@ -8915,7 +8915,8 @@
    "start": "2026-12-31T18:00Z",
    "matchup": "SA @ CHA",
    "date": "2026-12-31",
-   "result": null
+   "result": "public",
+   "final": "115-93"
   },
   "401910229-total": {
    "id": "401910229",
@@ -8928,7 +8929,8 @@
    "start": "2026-12-31T20:00Z",
    "matchup": "ORL @ IND",
    "date": "2026-12-31",
-   "result": null
+   "result": "public",
+   "final": "135-110"
   },
   "401910227-spread": {
    "id": "401910227",
@@ -8941,7 +8943,8 @@
    "start": "2026-12-31T20:00Z",
    "matchup": "MIL @ ATL",
    "date": "2026-12-31",
-   "result": null
+   "result": "public",
+   "final": "111-128"
   },
   "401910231-spread": {
    "id": "401910231",
@@ -8961,9 +8964,9 @@
    "market": "total",
    "public_side": "over",
    "public_name": "Over",
-   "pct": 79,
-   "money": 84,
-   "line": 213.5,
+   "pct": 82,
+   "money": 83,
+   "line": 214.5,
    "start": "2027-01-01T02:00Z",
    "matchup": "NY @ PHX",
    "date": "2026-12-31",
@@ -8974,11 +8977,24 @@
    "market": "spread",
    "public_side": "away",
    "public_name": "Lakers",
-   "pct": 72,
-   "money": 61,
-   "line": -10.5,
+   "pct": 75,
+   "money": 62,
+   "line": -11.5,
    "start": "2027-01-01T01:00Z",
    "matchup": "LAL @ NO",
+   "date": "2026-12-31",
+   "result": null
+  },
+  "401910233-total": {
+   "id": "401910233",
+   "market": "total",
+   "public_side": "over",
+   "public_name": "Over",
+   "pct": 72,
+   "money": 71,
+   "line": 226.5,
+   "start": "2027-01-01T01:00Z",
+   "matchup": "MIA @ OKC",
    "date": "2026-12-31",
    "result": null
   }
