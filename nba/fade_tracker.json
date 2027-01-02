@@ -9041,7 +9041,8 @@
    "start": "2027-01-02T00:30Z",
    "matchup": "ORL @ DET",
    "date": "2027-01-01",
-   "result": null
+   "result": "public",
+   "final": "104-119"
   },
   "401910237-total": {
    "id": "401910237",
@@ -9054,7 +9055,8 @@
    "start": "2027-01-02T00:30Z",
    "matchup": "LAC @ TOR",
    "date": "2027-01-01",
-   "result": null
+   "result": "public",
+   "final": "95-130"
   },
   "401910238-total": {
    "id": "401910238",
@@ -9067,7 +9069,8 @@
    "start": "2027-01-02T01:00Z",
    "matchup": "PHI @ MIL",
    "date": "2027-01-01",
-   "result": null
+   "result": "fade",
+   "final": "113-101"
   },
   "401910239-spread": {
    "id": "401910239",
@@ -9080,7 +9083,8 @@
    "start": "2027-01-02T01:30Z",
    "matchup": "DAL @ HOU",
    "date": "2027-01-01",
-   "result": null
+   "result": "public",
+   "final": "114-104"
   },
   "401910239-total": {
    "id": "401910239",
@@ -9093,7 +9097,8 @@
    "start": "2027-01-02T01:30Z",
    "matchup": "DAL @ HOU",
    "date": "2027-01-01",
-   "result": null
+   "result": "fade",
+   "final": "114-104"
   },
   "401910240-spread": {
    "id": "401910240",
@@ -9106,7 +9111,8 @@
    "start": "2027-01-02T02:30Z",
    "matchup": "BOS @ UTAH",
    "date": "2027-01-01",
-   "result": null
+   "result": "public",
+   "final": "121-107"
   },
   "401910240-total": {
    "id": "401910240",
@@ -9119,7 +9125,8 @@
    "start": "2027-01-02T02:30Z",
    "matchup": "BOS @ UTAH",
    "date": "2027-01-01",
-   "result": null
+   "result": "public",
+   "final": "121-107"
   },
   "401910238-spread": {
    "id": "401910238",
@@ -9132,16 +9139,17 @@
    "start": "2027-01-02T01:00Z",
    "matchup": "PHI @ MIL",
    "date": "2027-01-01",
-   "result": null
+   "result": "public",
+   "final": "113-101"
   },
   "401910241-total": {
    "id": "401910241",
    "market": "total",
    "public_side": "over",
    "public_name": "Over",
-   "pct": 82,
-   "money": 77,
-   "line": 218.5,
+   "pct": 88,
+   "money": 92,
+   "line": 217.5,
    "start": "2027-01-02T18:00Z",
    "matchup": "CLE @ CHA",
    "date": "2027-01-02",
@@ -9152,9 +9160,9 @@
    "market": "total",
    "public_side": "over",
    "public_name": "Over",
-   "pct": 85,
-   "money": 92,
-   "line": 224.5,
+   "pct": 80,
+   "money": 83,
+   "line": 225.5,
    "start": "2027-01-02T22:00Z",
    "matchup": "NY @ DEN",
    "date": "2027-01-02",
@@ -9165,8 +9173,8 @@
    "market": "spread",
    "public_side": "away",
    "public_name": "Timberwolves",
-   "pct": 76,
-   "money": 66,
+   "pct": 78,
+   "money": 81,
    "line": -2.5,
    "start": "2027-01-03T00:00Z",
    "matchup": "MIN @ IND",
@@ -9178,8 +9186,8 @@
    "market": "total",
    "public_side": "over",
    "public_name": "Over",
-   "pct": 73,
-   "money": 81,
+   "pct": 81,
+   "money": 80,
    "line": 226.5,
    "start": "2027-01-03T00:00Z",
    "matchup": "MIN @ IND",
@@ -9192,7 +9200,7 @@
    "public_side": "away",
    "public_name": "Heat",
    "pct": 87,
-   "money": 92,
+   "money": 90,
    "line": -6.5,
    "start": "2027-01-03T00:00Z",
    "matchup": "MIA @ NO",
@@ -9204,11 +9212,141 @@
    "market": "total",
    "public_side": "over",
    "public_name": "Over",
-   "pct": 78,
-   "money": 85,
+   "pct": 76,
+   "money": 72,
    "line": 225.5,
    "start": "2027-01-03T02:00Z",
    "matchup": "SAC @ PHX",
+   "date": "2027-01-02",
+   "result": null
+  },
+  "401910242-spread": {
+   "id": "401910242",
+   "market": "spread",
+   "public_side": "home",
+   "public_name": "Nuggets",
+   "pct": 70,
+   "money": 78,
+   "line": -4.5,
+   "start": "2027-01-02T22:00Z",
+   "matchup": "NY @ DEN",
+   "date": "2027-01-02",
+   "result": null
+  },
+  "401910245-total": {
+   "id": "401910245",
+   "market": "total",
+   "public_side": "over",
+   "public_name": "Over",
+   "pct": 85,
+   "money": 80,
+   "line": 224.5,
+   "start": "2027-01-03T00:30Z",
+   "matchup": "DAL @ ATL",
+   "date": "2027-01-02",
+   "result": null
+  },
+  "401910246-spread": {
+   "id": "401910246",
+   "market": "spread",
+   "public_side": "away",
+   "public_name": "Lakers",
+   "pct": 78,
+   "money": 83,
+   "line": -7.5,
+   "start": "2027-01-03T01:00Z",
+   "matchup": "LAL @ CHI",
+   "date": "2027-01-02",
+   "result": null
+  },
+  "401910246-total": {
+   "id": "401910246",
+   "market": "total",
+   "public_side": "over",
+   "public_name": "Over",
+   "pct": 74,
+   "money": 71,
+   "line": 232.5,
+   "start": "2027-01-03T01:00Z",
+   "matchup": "LAL @ CHI",
+   "date": "2027-01-02",
+   "result": null
+  },
+  "401910247-spread": {
+   "id": "401910247",
+   "market": "spread",
+   "public_side": "home",
+   "public_name": "Thunder",
+   "pct": 71,
+   "money": 79,
+   "line": -11.5,
+   "start": "2027-01-03T01:00Z",
+   "matchup": "UTAH @ OKC",
+   "date": "2027-01-02",
+   "result": null
+  },
+  "401910248-spread": {
+   "id": "401910248",
+   "market": "spread",
+   "public_side": "home",
+   "public_name": "Warriors",
+   "pct": 71,
+   "money": 68,
+   "line": -8.5,
+   "start": "2027-01-03T01:30Z",
+   "matchup": "BKN @ GS",
+   "date": "2027-01-02",
+   "result": null
+  },
+  "401910248-total": {
+   "id": "401910248",
+   "market": "total",
+   "public_side": "over",
+   "public_name": "Over",
+   "pct": 77,
+   "money": 81,
+   "line": 225.5,
+   "start": "2027-01-03T01:30Z",
+   "matchup": "BKN @ GS",
+   "date": "2027-01-02",
+   "result": null
+  },
+  "401910249-spread": {
+   "id": "401910249",
+   "market": "spread",
+   "public_side": "home",
+   "public_name": "Suns",
+   "pct": 81,
+   "money": 88,
+   "line": -12.5,
+   "start": "2027-01-03T02:00Z",
+   "matchup": "SAC @ PHX",
+   "date": "2027-01-02",
+   "result": null
+  },
+  "401910250-spread": {
+   "id": "401910250",
+   "market": "spread",
+   "public_side": "away",
+   "public_name": "Celtics",
+   "pct": 83,
+   "money": 67,
+   "line": -1.5,
+   "start": "2027-01-03T03:00Z",
+   "matchup": "BOS @ POR",
+   "date": "2027-01-02",
+   "result": null
+  },
+  "401910250-total": {
+   "id": "401910250",
+   "market": "total",
+   "public_side": "over",
+   "public_name": "Over",
+   "pct": 87,
+   "money": 90,
+   "line": 221.5,
+   "start": "2027-01-03T03:00Z",
+   "matchup": "BOS @ POR",
    "date": "2027-01-02",
    "result": null
   }
