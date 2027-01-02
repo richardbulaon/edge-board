@@ -9013,7 +9013,8 @@
    "start": "2027-01-01T22:00Z",
    "matchup": "SA @ WSH",
    "date": "2027-01-01",
-   "result": null
+   "result": "public",
+   "final": "120-101"
   },
   "401910235-total": {
    "id": "401910235",
@@ -9026,7 +9027,8 @@
    "start": "2027-01-01T22:00Z",
    "matchup": "SA @ WSH",
    "date": "2027-01-01",
-   "result": null
+   "result": "public",
+   "final": "120-101"
   },
   "401910236-total": {
    "id": "401910236",
@@ -9130,6 +9132,84 @@
    "start": "2027-01-02T01:00Z",
    "matchup": "PHI @ MIL",
    "date": "2027-01-01",
+   "result": null
+  },
+  "401910241-total": {
+   "id": "401910241",
+   "market": "total",
+   "public_side": "over",
+   "public_name": "Over",
+   "pct": 82,
+   "money": 77,
+   "line": 218.5,
+   "start": "2027-01-02T18:00Z",
+   "matchup": "CLE @ CHA",
+   "date": "2027-01-02",
+   "result": null
+  },
+  "401910242-total": {
+   "id": "401910242",
+   "market": "total",
+   "public_side": "over",
+   "public_name": "Over",
+   "pct": 85,
+   "money": 92,
+   "line": 224.5,
+   "start": "2027-01-02T22:00Z",
+   "matchup": "NY @ DEN",
+   "date": "2027-01-02",
+   "result": null
+  },
+  "401910243-spread": {
+   "id": "401910243",
+   "market": "spread",
+   "public_side": "away",
+   "public_name": "Timberwolves",
+   "pct": 76,
+   "money": 66,
+   "line": -2.5,
+   "start": "2027-01-03T00:00Z",
+   "matchup": "MIN @ IND",
+   "date": "2027-01-02",
+   "result": null
+  },
+  "401910243-total": {
+   "id": "401910243",
+   "market": "total",
+   "public_side": "over",
+   "public_name": "Over",
+   "pct": 73,
+   "money": 81,
+   "line": 226.5,
+   "start": "2027-01-03T00:00Z",
+   "matchup": "MIN @ IND",
+   "date": "2027-01-02",
+   "result": null
+  },
+  "401910244-spread": {
+   "id": "401910244",
+   "market": "spread",
+   "public_side": "away",
+   "public_name": "Heat",
+   "pct": 87,
+   "money": 92,
+   "line": -6.5,
+   "start": "2027-01-03T00:00Z",
+   "matchup": "MIA @ NO",
+   "date": "2027-01-02",
+   "result": null
+  },
+  "401910249-total": {
+   "id": "401910249",
+   "market": "total",
+   "public_side": "over",
+   "public_name": "Over",
+   "pct": 78,
+   "money": 85,
+   "line": 225.5,
+   "start": "2027-01-03T02:00Z",
+   "matchup": "SAC @ PHX",
+   "date": "2027-01-02",
    "result": null
   }
  }
